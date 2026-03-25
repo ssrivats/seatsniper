@@ -95,7 +95,7 @@ async def stop(update: Update, context: ContextTypes.DEFAULT_TYPE):
 # Main
 # ----------------------
 if __name__ == "__main__":
-    BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+    BOT_TOKEN = "8699125079:AAFKTUPCp3EFZScXiIK49BAwsTGfr013igs"
 
     app = ApplicationBuilder().token(BOT_TOKEN).build()
 
