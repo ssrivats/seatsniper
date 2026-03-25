@@ -1,8 +1,11 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
+import asyncio
+
 # In-memory storage (temporary)
 TRACKERS = {}
+TASKS = {}
 
 # ----------------------
 # /start
